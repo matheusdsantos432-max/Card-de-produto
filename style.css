@@ -1,0 +1,125 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-image: #252525;
+      background-image: url(Fundo\ de\ Card\ E.jpg);
+    }
+
+    .card {
+      width: 200px;
+      background-color: rgb(160, 159, 159);
+      padding: 15px;
+      margin: 50px auto;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgb(0, 0, 0);
+    }
+
+    .imagem {
+      background-image: url(Produto-camisa\ S.jpg);
+      height: 190px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-calça\ de\ A.jpg);
+      height: 190px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-blazer.jpg);
+      height: 190px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-colete\ S.jpg);
+      height: 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-sapato\ S.jpg);
+      height: 100px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-cinto\ S.jpg);
+      height: 100px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-gravata.jpg);
+      height: 100px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-image: url(Produto-chapéu\ F.jpg);
+      height: 100px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nome {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .descricao {
+      font-size: 14px;
+      color: gray;
+      margin-bottom: 10px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: blue;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: darkblue;
+    }
